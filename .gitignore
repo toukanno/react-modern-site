@@ -6,3 +6,7 @@ dist
 ios/App/Pods
 ios/App/App/public
 ios/App/DerivedData
+
+# Local dev server logs and scratch files
+*.log
+tmp/
